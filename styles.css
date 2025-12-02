@@ -1,0 +1,101 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f6d365, #fda085);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.creator {
+    font-style: italic;
+    margin-top: 5px;
+    color: #555;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h1, h2 {
+    color: #d63447;
+    text-align: center;
+}
+
+button {
+    background-color: #d63447;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #ff6b81;
+    transform: scale(1.05);
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+#display-messages {
+    margin-top: 15px;
+}
+
+#display-messages p {
+    background-color: #ffe5e5;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    opacity: 0;
+    animation: fadeInMsg 1s ease forwards;
+}
+
+#display-messages p:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s, background-color 0.3s;
+    background-color: #ffd6d6;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 -4px 6px rgba(0,0,0,0.1);
+}
+
+/* Animations */
+@keyframes fadeInMsg {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}

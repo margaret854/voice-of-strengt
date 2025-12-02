@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIV/AIDS Awareness Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🧬 Breaking the Silence: HIV/AIDS Awareness</h1>
+        <p class="creator">Created by: <span id="creator-name">Margaret Ndong</span></p>
+    </header>
+
+    <main>
+        <!-- Introduction -->
+        <section class="intro">
+            <h2>Welcome to Our Awareness Project</h2>
+            <p>Learn, Understand, and Support. Let’s fight stigma together!</p>
+        </section>
+
+        <!-- Facts Section -->
+        <section class="facts-section">
+            <h2>Did You Know?</h2>
+            <p id="fact">Click the button to see an HIV/AIDS fact!</p>
+            <button id="factBtn">Show Fact</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="quiz-section">
+            <h2>Quick Quiz</h2>
+            <p>True or False: HIV can be transmitted by sharing a glass of water?</p>
+            <button class="quiz-btn" data-answer="false">True</button>
+            <button class="quiz-btn" data-answer="true">False</button>
+            <p id="quiz-feedback"></p>
+        </section>
+
+        <!-- Support Messages -->
+        <section class="message-section">
+            <h2>Support Message</h2>
+            <textarea id="message-input" placeholder="Write a supportive message..."></textarea>
+            <button id="submit-message">Submit Message</button>
+            <div id="display-messages"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Let’s create a stigma-free community together 💙</p>
+    </footer>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
